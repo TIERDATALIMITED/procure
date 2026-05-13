@@ -1,0 +1,13 @@
+
+@media print {
+    body{
+        font-size:5px;
+        font-family: Arial, sans-serif;
+
+    }
+
+    table.page-break { page-break-inside:auto }
+    tr    { page-break-inside:auto; page-break-after:always }
+
+
+}

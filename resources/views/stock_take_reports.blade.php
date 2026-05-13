@@ -1,0 +1,36 @@
+@extends('layouts.master')
+
+@section('content')
+    <div class="container-fluid" id="expenditure">
+        <div class="row page-titles">
+            <div class="col-md-5 align-self-center">
+                <h3 class="text-themecolor">Stock take report</h3>
+            </div>
+        </div>
+        <div class="row">
+
+            <div class="col-lg-12 col-md-12">
+                <div class="card">
+                    @if( $flash = session("message"))
+                        <div class="alert alert-success alert-dismissible">
+                            <button type="button" class="close" data-dismiss="alert" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+                            {{ $flash }}
+                        </div>
+                    @endif
+
+                    <div class="col-lg-12 col-md-12">
+
+
+                    </div>
+                    <div class="card-body">
+
+                        <div class="table-responsive">
+                            <stock_take></stock_take>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+@endsection

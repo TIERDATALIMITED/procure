@@ -1,0 +1,33 @@
+@extends('layouts.master')
+
+@section('content')
+
+
+        <div class="container-fluid" id="inventory">
+            <div class="row">
+                <div class="col-lg-12 col-md-12">
+                    <div class="card">
+
+                        @if( $flash = session("message"))
+                            <div class="alert alert-success alert-dismissible">
+                                <button type="button" class="close" data-dismiss="alert" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+                                {{ $flash }}
+                            </div>
+                        @endif
+
+                            <div class="card-body" id="department_requests" >
+                                <div class="table-responsive">
+                                    <items_request></items_request>
+                                </div>
+                            </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+   {{-- @else
+        <div class="alert alert-danger">
+            <i class="fa fa-exclamation"></i> You have no permissions for this view. Contact system administrator.
+        </div>
+    @endcan--}}
+
+@endsection
